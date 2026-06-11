@@ -1,1 +1,110 @@
+<!--Este é o arquivo HTML do jogo de adivinhação.
+Ele contém a estrutura básica da página, incluindo um campo de entrada para o palpite do usuário,
+um botão para verificar o palpite e um parágrafo para exibir o resultado.
+Além disso, ele inclui links para os arquivos CSS e JavaScript necessários para o funcionamento do jogo.-->
 
+<!DOCTYPE html> <!-- Esta linha indica que o documento é um arquivo HTML5. -->
+
+<html lang="pt-BR"> <!-- Esta linha define o idioma do documento como português do Brasil. -->
+
+<head> <!-- A seção <head> contém informações sobre o documento, como o título e links para arquivos externos. -->
+
+    <meta charset="UTF-8">
+    <!-- Esta linha define a codificação de caracteres do documento como UTF-8, garantindo que caracteres especiais sejam exibidos corretamente. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Esta linha garante que a página seja responsiva, ajustando-se ao tamanho da tela do dispositivo. -->
+
+    <title>Jogo de Adivinhação</title>
+    <!-- Esta linha define o título da página, que é exibido na aba do navegador. -->
+
+    <!-- Aqui vocês precisam conectar o arquivo CSS ao HTML, senão são apenas arquivos soltos. -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<!-- A seção <body> contém o conteúdo visível da página, incluindo textos, campos de entrada e botões. -->
+
+    <h1>Jogo de Adivinhação</h1>
+    <!-- Este é o título principal do jogo, exibido em destaque na página. -->
+
+    <p>Digite um número entre 1 e 100:</p>
+    <!-- Esta linha instrui o usuário a inserir um número dentro do intervalo especificado. -->
+
+    <input type="number" id="palpite" min="1" max="100">
+    <!-- Este é um campo de entrada onde o usuário pode digitar seu palpite.
+         Ele é do tipo "number" e possui valor mínimo de 1 e máximo de 100. -->
+
+    <br><br>
+    <!-- Esta linha adiciona espaçamento visual entre os elementos da página. -->
+
+    <button onclick="verificarPalpite()" class="glow-on-hover" type="button">
+        Verificar Número
+    </button>
+    <!-- Este botão chama a função verificarPalpite() quando o usuário clicar nele.
+         Essa função será responsável por verificar se o número digitado está correto. -->
+
+    <p id="resultado"></p>
+    <!-- Este parágrafo será utilizado para exibir mensagens do jogo.
+         Exemplos:
+         "Tente um número maior."
+         "Tente um número menor."
+         "Parabéns! Você acertou!" -->
+
+    <hr>
+    <!-- Esta linha cria uma divisão visual entre o jogo e a validação de e-mails. -->
+
+    <h2>Validação de E-mail</h2>
+    <!-- Título da seção responsável pela validação de e-mails. -->
+
+    <p>Digite um e-mail:</p>
+    <!-- Instrução para o usuário informar um endereço de e-mail. -->
+
+    <input type="text" id="email">
+    <!-- Campo de texto onde o usuário irá digitar um e-mail.
+         Exemplo:
+         usuario@exemplo.com -->
+
+    <br><br>
+
+    <button onclick="validarEmail()" class="glow-on-hover">
+        Verificar E-mail
+    </button>
+    <!-- Este botão chama a função validarEmail().
+         Essa função utilizará uma expressão regular (Regex)
+         para verificar se o formato do e-mail está correto. -->
+
+    <p id="resultadoEmail"></p>
+    <!-- Este parágrafo exibirá o resultado da validação.
+         Exemplos:
+         "E-mail válido."
+         "E-mail inválido." -->
+
+    <br><br>
+
+    <a href="https://www.google.com" target="_blank">
+        Ir para o Google
+    </a>
+    <!-- Esta tag cria um hiperlink para o Google.
+         href define o endereço para onde o link aponta.
+         target="_blank" faz o site abrir em uma nova aba. -->
+
+    <br><br>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <!-- Este script importa a biblioteca canvas-confetti.
+         Ela será utilizada para exibir os confetes quando o usuário acertar o número sorteado. -->
+
+    <!-- Aqui vocês precisam conectar o arquivo JS ao HTML, senão são apenas arquivos soltos. -->
+    <script src="script.js"></script>
+    <!-- Este script importa o arquivo script.js.
+         É nele que estarão as funções:
+         verificarPalpite()
+         validarEmail()
+
+         Sem essa linha, o JavaScript não será executado. -->
+
+</body>
+
+</html>
